@@ -56,3 +56,6 @@ Python, pandas, numpy, seaborn, matplotlib, scikit-learn
 
 ## Author
 Khushi Singla | https://www.linkedin.com/in/khushiisinglaa/
+
+## Certificate
+[View my certificate](churn_certificate.pdf)
